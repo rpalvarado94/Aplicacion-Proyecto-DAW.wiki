@@ -1,3 +1,5 @@
+#ESTA ES LA PÁGINA DE MANTENIMIENTO EQUIPO, POR SI HAY QUE HACERLE UNA MODIFICACIÓN
+
 <br><div class="table-responsive">
 	<div class="jumbotron">
 	<form method="POST" class="form-inline">
